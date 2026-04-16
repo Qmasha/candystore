@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Candy Store</string>
+
+    <string name="action_insert">Add</string>
+    <string name="action_update">Update</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_shop">Shop</string>
+    <string name="action_receipt">Receipt</string>
+    <string name="action_exit">Exit</string>
+
+</resources>
